@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-labelledby="t d">
-  <title id="t">Bola Samy, Mobile Technical Lead at LiquidC2</title>
-  <desc id="d">I lead teams that ship mobile products end to end: Flutter, native iOS, and the NestJS backends behind them.</desc>
+  <title id="t">Bola Samy, Senior Software Engineer at LiquidC2</title>
+  <desc id="d">I design systems and build every layer of them: architecture, backend, cloud, web and mobile.</desc>
 
   <defs>
     <clipPath id="frame"><rect width="1200" height="380" rx="20"/></clipPath>
@@ -17,16 +17,6 @@
     <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
       <feGaussianBlur stdDeviation="60"/>
     </filter>
-
-    <linearGradient id="line" x1="0" x2="1" y1="0" y2="0">
-      <stop offset="0" stop-color="#54c5f8"/>
-      <stop offset="1" stop-color="#f5a524"/>
-    </linearGradient>
-    <linearGradient id="area" x1="0" x2="0" y1="0" y2="1">
-      <stop offset="0" stop-color="#54c5f8" stop-opacity="0.28"/>
-      <stop offset="1" stop-color="#54c5f8" stop-opacity="0"/>
-    </linearGradient>
-    <clipPath id="screen"><rect x="798" y="52" width="154" height="284" rx="19"/></clipPath>
   </defs>
 
   <style>
@@ -36,14 +26,18 @@
     .pulse  { animation: pulse 2.4s ease-in-out infinite; transform-origin: 84px 73px; }
     .glowA  { animation: drift 14s ease-in-out infinite alternate; }
     .glowB  { animation: drift 18s ease-in-out infinite alternate-reverse; }
+
+    /* Requests travel down the diagram, and each module lights up in turn. */
+    .flow   { animation: flow 2.6s linear infinite; }
+    .flow.b { animation-delay: 1.3s; }
+    .flow.c { animation-delay: .65s; }
+    .tile   { animation: lit 6s ease-in-out infinite; }
+    .tile.t2 { animation-delay: 1.5s; }
+    .tile.t3 { animation-delay: 3s; }
+    .tile.t4 { animation-delay: 4.5s; }
+
     /* Every loop starts and ends on the finished picture, so a viewer that
        never runs the animation still sees the complete banner. */
-    .chart  { stroke-dasharray: 190; stroke-dashoffset: 0; animation: draw 10s ease-in-out infinite; }
-    .fill   { animation: fillIn 10s ease-in-out infinite; }
-    .tip    { animation: tip 10s ease-in-out infinite; }
-    .row1   { animation: r1 10s ease-out infinite; }
-    .row2   { animation: r2 10s ease-out infinite; }
-    .row3   { animation: r3 10s ease-out infinite; }
     .l1     { animation: l1 10s linear infinite; }
     .l2     { animation: l2 10s linear infinite; }
     .l3     { animation: l3 10s linear infinite; }
@@ -53,12 +47,8 @@
 
     @keyframes pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: .45; transform: scale(.7); } }
     @keyframes drift { from { transform: translate(0, 0); } to { transform: translate(-40px, 24px); } }
-    @keyframes draw  { 0%, 3% { stroke-dashoffset: 0; opacity: 1; } 6% { stroke-dashoffset: 0; opacity: 0; } 7% { stroke-dashoffset: 190; opacity: 1; } 30%, 100% { stroke-dashoffset: 0; opacity: 1; } }
-    @keyframes fillIn{ 0%, 3% { opacity: 1; } 6%, 22% { opacity: 0; } 36%, 100% { opacity: 1; } }
-    @keyframes tip   { 0%, 3% { opacity: 1; } 6%, 28% { opacity: 0; } 32%, 100% { opacity: 1; } }
-    @keyframes r1    { 0%, 3% { opacity: 1; transform: none; } 6%, 8%  { opacity: 0; transform: translateY(6px); } 14%, 100% { opacity: 1; transform: none; } }
-    @keyframes r2    { 0%, 3% { opacity: 1; transform: none; } 6%, 14% { opacity: 0; transform: translateY(6px); } 20%, 100% { opacity: 1; transform: none; } }
-    @keyframes r3    { 0%, 3% { opacity: 1; transform: none; } 6%, 20% { opacity: 0; transform: translateY(6px); } 26%, 100% { opacity: 1; transform: none; } }
+    @keyframes flow  { 0% { transform: translateY(0); opacity: 0; } 15%, 80% { opacity: 1; } 100% { transform: translateY(34px); opacity: 0; } }
+    @keyframes lit   { 0%, 18%, 100% { stroke: #30363d; } 6%, 12% { stroke: #54c5f8; } }
     @keyframes l1    { 0%, 3% { opacity: 1; } 6%, 9%  { opacity: 0; } 11%, 100% { opacity: 1; } }
     @keyframes l2    { 0%, 3% { opacity: 1; } 6%, 22% { opacity: 0; } 24%, 100% { opacity: 1; } }
     @keyframes l3    { 0%, 3% { opacity: 1; } 6%, 34% { opacity: 0; } 36%, 100% { opacity: 1; } }
@@ -80,82 +70,78 @@
     <rect width="1200" height="380" fill="url(#dots)" mask="url(#dotMask)"/>
 
     <!-- role pill -->
-    <rect x="64" y="56" width="352" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
+    <rect x="64" y="56" width="378" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
     <circle class="pulse" cx="84" cy="73" r="4" fill="#3fb950"/>
-    <text class="mono" x="100" y="78" font-size="13.5" fill="#c9d1d9" letter-spacing="1.2">MOBILE TECHNICAL LEAD · LIQUIDC2</text>
+    <text class="mono" x="100" y="78" font-size="13.5" fill="#c9d1d9" letter-spacing="1.2">SENIOR SOFTWARE ENGINEER · LIQUIDC2</text>
 
     <!-- name -->
     <text class="sans" x="60" y="178" font-size="78" font-weight="800" fill="#f0f6fc" letter-spacing="-2">Bola Samy</text>
 
     <!-- what I do -->
     <text class="sans" font-size="22" fill="#c9d1d9">
-      <tspan x="64" y="226">I lead teams that ship mobile products end to end:</tspan>
-      <tspan x="64" y="256" fill="#8b949e">Flutter, native iOS, and the NestJS backends behind them.</tspan>
+      <tspan x="64" y="226">I design systems and build every layer of them:</tspan>
+      <tspan x="64" y="256" fill="#8b949e">architecture, backend, cloud, web and mobile.</tspan>
     </text>
 
-    <!-- stack chips -->
+    <!-- languages and infrastructure -->
     <g class="mono" font-size="14" fill="#c9d1d9">
-      <g><rect x="64"  y="294" width="87"  height="32" rx="8" fill="#161b22" stroke="#30363d"/><text x="78"  y="315" fill="#54c5f8">Flutter</text></g>
-      <g><rect x="161" y="294" width="70"  height="32" rx="8" fill="#161b22" stroke="#30363d"/><text x="175" y="315">Swift</text></g>
-      <g><rect x="241" y="294" width="78"  height="32" rx="8" fill="#161b22" stroke="#30363d"/><text x="255" y="315">Kotlin</text></g>
-      <g><rect x="329" y="294" width="78"  height="32" rx="8" fill="#161b22" stroke="#30363d"/><text x="343" y="315">NestJS</text></g>
-      <g><rect x="417" y="294" width="112" height="32" rx="8" fill="#161b22" stroke="#30363d"/><text x="431" y="315">PostgreSQL</text></g>
-      <g><rect x="539" y="294" width="104" height="32" rx="8" fill="#161b22" stroke="#30363d"/><text x="553" y="315" fill="#f5a524">AI agents</text></g>
+      <g><rect x="64"  y="294" width="112" height="32" rx="8" fill="#161b22" stroke="#30363d"/><text x="78"  y="315" fill="#54c5f8">TypeScript</text></g>
+      <g><rect x="186" y="294" width="62"  height="32" rx="8" fill="#161b22" stroke="#30363d"/><text x="200" y="315">Dart</text></g>
+      <g><rect x="258" y="294" width="70"  height="32" rx="8" fill="#161b22" stroke="#30363d"/><text x="272" y="315">Swift</text></g>
+      <g><rect x="338" y="294" width="112" height="32" rx="8" fill="#161b22" stroke="#30363d"/><text x="352" y="315">PostgreSQL</text></g>
+      <g><rect x="460" y="294" width="70"  height="32" rx="8" fill="#161b22" stroke="#30363d"/><text x="474" y="315">Azure</text></g>
+      <g><rect x="540" y="294" width="104" height="32" rx="8" fill="#161b22" stroke="#30363d"/><text x="554" y="315" fill="#f5a524">Terraform</text></g>
     </g>
 
-    <!-- phone -->
-    <rect x="790" y="44" width="170" height="300" rx="27" fill="#010409" stroke="#30363d" stroke-width="1.5"/>
-    <g clip-path="url(#screen)">
-      <rect x="798" y="52" width="154" height="284" fill="#0d1117"/>
-      <rect x="850" y="60" width="50" height="12" rx="6" fill="#010409"/>
+    <!-- architecture diagram -->
+    <g class="mono">
+      <!-- clients -->
+      <rect x="716" y="44" width="104" height="34" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+      <text x="768" y="66" font-size="12.5" fill="#c9d1d9" text-anchor="middle">web</text>
+      <rect x="838" y="44" width="104" height="34" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+      <text x="890" y="66" font-size="12.5" fill="#c9d1d9" text-anchor="middle">mobile</text>
 
-      <!-- app header -->
-      <rect x="812" y="90" width="46" height="7" rx="3.5" fill="#30363d"/>
-      <rect x="812" y="104" width="78" height="13" rx="4" fill="#c9d1d9"/>
-      <circle cx="930" cy="103" r="9" fill="#161b22" stroke="#30363d"/>
+      <!-- network boundary -->
+      <rect x="704" y="100" width="250" height="206" rx="14" fill="#0d1117" fill-opacity=".55" stroke="#30363d" stroke-width="1.5" stroke-dasharray="5 6"/>
+      <text x="718" y="296" font-size="10.5" fill="#6e7681" letter-spacing=".6">cloud · private network</text>
 
-      <!-- chart card -->
-      <rect x="810" y="130" width="130" height="82" rx="10" fill="#161b22" stroke="#21262d"/>
-      <path class="fill" d="M820 196 L838 186 L856 190 L874 172 L892 176 L910 156 L930 148 L930 204 L820 204 Z" fill="url(#area)"/>
-      <path class="chart" d="M820 196 L838 186 L856 190 L874 172 L892 176 L910 156 L930 148" fill="none" stroke="url(#line)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle class="tip" cx="930" cy="148" r="3.6" fill="#f5a524" stroke="#0d1117" stroke-width="1.5"/>
+      <!-- connectors -->
+      <path d="M768 78 V118 M890 78 V118 M829 218 V244" stroke="#30363d" stroke-width="1.5"/>
+      <circle class="flow"   cx="768" cy="81"  r="3" fill="#54c5f8"/>
+      <circle class="flow b" cx="890" cy="81"  r="3" fill="#54c5f8"/>
+      <circle class="flow c" cx="829" cy="214" r="3" fill="#f5a524"/>
 
-      <!-- list rows -->
-      <g class="row1">
-        <rect x="810" y="224" width="130" height="28" rx="8" fill="#161b22"/>
-        <circle cx="825" cy="238" r="6" fill="#54c5f8" opacity=".85"/>
-        <rect x="838" y="234" width="52" height="7" rx="3.5" fill="#8b949e"/>
-        <rect x="910" y="234" width="20" height="7" rx="3.5" fill="#3fb950"/>
+      <!-- api -->
+      <rect x="716" y="118" width="226" height="100" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+      <text x="730" y="138" font-size="11" fill="#8b949e" letter-spacing=".6">api · modular monolith</text>
+      <g font-size="11.5" fill="#c9d1d9" text-anchor="middle">
+        <rect class="tile"    x="728" y="148" width="98" height="26" rx="6" fill="#0d1117" stroke="#30363d"/><text x="777" y="165">auth</text>
+        <rect class="tile t2" x="832" y="148" width="98" height="26" rx="6" fill="#0d1117" stroke="#30363d"/><text x="881" y="165">payments</text>
+        <rect class="tile t3" x="728" y="180" width="98" height="26" rx="6" fill="#0d1117" stroke="#30363d"/><text x="777" y="197">catalog</text>
+        <rect class="tile t4" x="832" y="180" width="98" height="26" rx="6" fill="#0d1117" stroke="#30363d"/><text x="881" y="197">search</text>
       </g>
-      <g class="row2">
-        <rect x="810" y="258" width="130" height="28" rx="8" fill="#161b22"/>
-        <circle cx="825" cy="272" r="6" fill="#f5a524" opacity=".85"/>
-        <rect x="838" y="268" width="40" height="7" rx="3.5" fill="#8b949e"/>
-        <rect x="910" y="268" width="20" height="7" rx="3.5" fill="#3fb950"/>
-      </g>
-      <g class="row3">
-        <rect x="810" y="292" width="130" height="28" rx="8" fill="#161b22"/>
-        <circle cx="825" cy="306" r="6" fill="#8b949e" opacity=".85"/>
-        <rect x="838" y="302" width="60" height="7" rx="3.5" fill="#8b949e"/>
-        <rect x="910" y="302" width="20" height="7" rx="3.5" fill="#30363d"/>
-      </g>
+
+      <!-- database -->
+      <rect x="744" y="244" width="170" height="36" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+      <circle cx="762" cy="262" r="4" fill="#54c5f8"/>
+      <text x="776" y="266.5" font-size="12" fill="#c9d1d9">postgres · rls</text>
     </g>
 
-    <!-- release terminal -->
-    <rect x="922" y="156" width="234" height="178" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
-    <path d="M922 186 H1156" stroke="#30363d"/>
-    <circle cx="940" cy="171" r="4.5" fill="#30363d"/>
-    <circle cx="955" cy="171" r="4.5" fill="#30363d"/>
-    <circle cx="970" cy="171" r="4.5" fill="#30363d"/>
-    <text class="mono" x="1142" y="175" font-size="11" fill="#6e7681" text-anchor="end">release</text>
+    <!-- infrastructure terminal -->
+    <rect x="972" y="140" width="196" height="186" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+    <path d="M972 170 H1168" stroke="#30363d"/>
+    <circle cx="990" cy="155" r="4.5" fill="#30363d"/>
+    <circle cx="1005" cy="155" r="4.5" fill="#30363d"/>
+    <circle cx="1020" cy="155" r="4.5" fill="#30363d"/>
+    <text class="mono" x="1154" y="159" font-size="11" fill="#6e7681" text-anchor="end">infra</text>
 
-    <g class="mono" font-size="13">
-      <text class="l1" x="938" y="212" fill="#f0f6fc"><tspan fill="#6e7681">$ </tspan>ship --release</text>
-      <text class="l2" x="938" y="237" fill="#8b949e"><tspan fill="#3fb950">✓ </tspan>analyze</text>
-      <text class="l3" x="938" y="262" fill="#8b949e"><tspan fill="#3fb950">✓ </tspan>test · unit + e2e</text>
-      <text class="l4" x="938" y="287" fill="#8b949e"><tspan fill="#3fb950">✓ </tspan>build · ios + android</text>
-      <text class="l5" x="938" y="312" fill="#f5a524">→ TestFlight · Play</text>
-      <rect class="cursor" x="1096" y="301" width="8" height="14" fill="#f5a524"/>
+    <g class="mono" font-size="12.5">
+      <text class="l1" x="986" y="197" fill="#f0f6fc"><tspan fill="#6e7681">$ </tspan>terraform apply</text>
+      <text class="l2" x="986" y="223" fill="#8b949e"><tspan fill="#3fb950">✓ </tspan>network + dns</text>
+      <text class="l3" x="986" y="249" fill="#8b949e"><tspan fill="#3fb950">✓ </tspan>container apps</text>
+      <text class="l4" x="986" y="275" fill="#8b949e"><tspan fill="#3fb950">✓ </tspan>postgres + rls</text>
+      <text class="l5" x="986" y="301" fill="#f5a524">→ apply complete</text>
+      <rect class="cursor" x="1112" y="290" width="8" height="14" fill="#f5a524"/>
     </g>
   </g>
 
