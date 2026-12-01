@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-labelledby="t d">
-  <title id="t">Bola Samy, Senior Software Engineer at LiquidC2</title>
+  <title id="t">Bola Samy, Senior Software Engineer at Liquid C2 MENA</title>
   <desc id="d">I design systems and build every layer of them: architecture, backend, cloud, web and mobile.</desc>
 
   <defs>
@@ -70,9 +70,9 @@
     <rect width="1200" height="380" fill="url(#dots)" mask="url(#dotMask)"/>
 
     <!-- role pill -->
-    <rect x="64" y="56" width="378" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
+    <rect x="64" y="56" width="426" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
     <circle class="pulse" cx="84" cy="73" r="4" fill="#3fb950"/>
-    <text class="mono" x="100" y="78" font-size="13.5" fill="#c9d1d9" letter-spacing="1.2">SENIOR SOFTWARE ENGINEER · LIQUIDC2</text>
+    <text class="mono" x="100" y="78" font-size="13.5" fill="#c9d1d9" letter-spacing="1.2">SENIOR SOFTWARE ENGINEER · LIQUID C2 MENA</text>
 
     <!-- name -->
     <text class="sans" x="60" y="178" font-size="78" font-weight="800" fill="#f0f6fc" letter-spacing="-2">Bola Samy</text>
