@@ -1,12 +1,16 @@
-<img src="assets/cover.svg" width="100%" alt="Bola Samy, Senior Software Engineer at Liquid C2 MENA. Software engineering, architecture and DevSecOps. I design systems, build them, and ship them securely.">
+<img src="assets/banner.svg" width="100%" alt="Bola Samy, hands-on software architect. Design it. Build it. Secure it. Ship it. Software architect and senior engineer at Liquid C2 MENA.">
 
-Senior software engineer in Cairo, 7+ years in. I care about how software is designed, built and shipped: clean engineering, sound architecture, and security in the pipeline from the first commit. Right now I'm the founding engineer at Liquid C2 MENA.
+### Software Architect · Senior Software Engineer · DevSecOps and Cloud
+
+**Design it. Build it. Secure it. Ship it.**
+
+I'm a hands-on software architect in Cairo with 7+ years of shipping production software. I design the system, then I stay to build it: the code, the pipeline that carries it, and the infrastructure it runs on. Currently founding engineer at Liquid C2 MENA.
 
 [LinkedIn](https://www.linkedin.com/in/bola-samy/) · Cairo, Egypt (UTC+2)
 
 <img src="assets/numbers.svg" width="100%" alt="7+ years building production software. 4 sectors: fintech, healthtech, edtech and B2B. 7 apps shipped to the App Store and Google Play. 10K+ downloads on Safe Investments.">
 
-<img src="assets/focus.svg" width="100%" alt="What I focus on. Software engineering: backend, web and mobile, tested at every level. Software architecture: system design and trade-offs, secure and multi-tenant by design, decisions written down. DevSecOps: CI/CD with security gates, infrastructure as code, cloud-native on Azure.">
+<img src="assets/pillars.svg" width="100%" alt="What I do. Software architecture: system design and trade-offs, secure and multi-tenant by design, decisions written down. Software engineering: backend, web and mobile, tested at every level. DevSecOps and cloud: CI/CD with security gates, infrastructure as code, cloud-native on Azure.">
 
 ## Highlights
 
@@ -15,6 +19,14 @@ Senior software engineer in Cairo, 7+ years in. I care about how software is des
 - **Fintech in production.** Safe Investments (10K+ downloads) and Touba for Madinet Masr.
 - **Led the architecture overhaul of Bey2ollak**, one of Egypt's best-known traffic apps.
 - **Brings new tech into teams.** Kotlin Multiplatform at webkeyz, AI-assisted development at Liquid C2, and Beats AI, an internal automation tool.
+
+## How I think
+
+- **Every design is a trade-off.** Scale, security, cost, and the team that has to run it. I choose on purpose and write the decision down.
+- **Simple first.** Start with the simplest architecture that fits, and split it only when the system proves it needs to.
+- **Secure by design.** Access control, tenant isolation and secrets belong in the first design, and they get tests like any other feature.
+- **If it isn't automated, it isn't finished.** Infrastructure is code, the pipeline carries the checks, and every release is repeatable.
+- **An architect who ships.** I stay in the code, so the design survives contact with production.
 
 ## Languages and tools
 
