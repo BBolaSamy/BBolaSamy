@@ -1,8 +1,8 @@
-<img src="assets/banner.svg" width="100%" alt="Bola Samy, hands-on software architect. Design it. Build it. Secure it. Ship it. Software architect and senior engineer at Liquid C2 MENA.">
+<img src="assets/hero.svg" width="100%" alt="Bola Samy, hands-on software architect. Design it. Build it. Ship it. Run it. Software architect and senior engineer at Liquid C2 MENA.">
 
-### Software Architect · Senior Software Engineer · DevSecOps and Cloud
+### Software Architect · Senior Software Engineer · DevOps and Cloud
 
-**Design it. Build it. Secure it. Ship it.**
+**Design it. Build it. Ship it. Run it.**
 
 I'm a hands-on software architect in Cairo with 7+ years of shipping production software. I design the system, then I stay to build it: the code, the pipeline that carries it, and the infrastructure it runs on. Currently founding engineer at Liquid C2 MENA.
 
@@ -10,12 +10,12 @@ I'm a hands-on software architect in Cairo with 7+ years of shipping production 
 
 <img src="assets/numbers.svg" width="100%" alt="7+ years building production software. 4 sectors: fintech, healthtech, edtech and B2B. 7 apps shipped to the App Store and Google Play. 10K+ downloads on Safe Investments.">
 
-<img src="assets/pillars.svg" width="100%" alt="What I do. Software architecture: system design and trade-offs, secure and multi-tenant by design, decisions written down. Software engineering: backend, web and mobile, tested at every level. DevSecOps and cloud: CI/CD with security gates, infrastructure as code, cloud-native on Azure.">
+<img src="assets/disciplines.svg" width="100%" alt="What I do. Software architecture: system design and trade-offs, secure and multi-tenant by design, decisions written down. Software engineering: backend, web and mobile, tested at every level. DevOps and cloud: CI/CD pipelines, infrastructure as code, cloud-native on Azure.">
 
 ## Highlights
 
 - **Founding engineer at Liquid C2 MENA**, leading a security-first B2B platform from the first design decision to production.
-- **Security in the pipeline, not after it.** Scanning and access-control tests run on every change.
+- **Everything as code.** Environments are provisioned from code, and every release goes through the pipeline.
 - **Fintech in production.** Safe Investments (10K+ downloads) and Touba for Madinet Masr.
 - **Led the architecture overhaul of Bey2ollak**, one of Egypt's best-known traffic apps.
 - **Brings new tech into teams.** Kotlin Multiplatform at webkeyz, AI-assisted development at Liquid C2, and Beats AI, an internal automation tool.
@@ -52,7 +52,7 @@ I'm a hands-on software architect in Cairo with 7+ years of shipping production 
 ![Redis](https://img.shields.io/badge/Redis-161b22?style=for-the-badge&logo=redis&logoColor=ff4438)
 ![Firebase](https://img.shields.io/badge/Firebase-161b22?style=for-the-badge&logo=firebase&logoColor=ffca28)
 
-**Cloud and DevSecOps**
+**Cloud and DevOps**
 
 ![Azure](https://img.shields.io/badge/Azure-161b22?style=for-the-badge)
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-161b22?style=for-the-badge)
@@ -96,11 +96,11 @@ I'm a hands-on software architect in Cairo with 7+ years of shipping production 
 
 **Senior Software Engineer · Liquid C2 MENA** · Jul 2026 to now
 
-- Founding engineer on a security-first B2B platform, responsible for architecture, cloud infrastructure, backend, frontend, DevSecOps and quality automation.
+- Founding engineer on a security-first B2B platform, responsible for architecture, cloud infrastructure, backend, frontend, DevOps and quality automation.
 - Weighed monolithic, modular, microservice, event-driven and serverless designs, chose the stack, and recorded each choice as an architecture decision record.
 - Built role-based access control, multi-tenant data isolation, separation of duties and audit logging into the backend and web apps.
 - Designed the cloud setup around least privilege, network isolation, managed identities and secrets, and encryption, with every environment provisioned as code.
-- Set up CI/CD with security gates and automated tests at every level, and introduced AI-assisted development and code review.
+- Set up CI/CD pipelines and automated tests at every level, and introduced AI-assisted development and code review.
 
 **Senior Software Engineer · webkeyz** · Sep 2023 to Jun 2026
 

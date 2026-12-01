@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-labelledby="t d">
+  <title id="t">Bola Samy, hands-on software architect</title>
+  <desc id="d">Design it. Build it. Ship it. Run it. Software architect and senior engineer at Liquid C2 MENA.</desc>
+
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="380" rx="20"/></clipPath>
+
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#30363d"/>
+    </pattern>
+    <linearGradient id="fadeX" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0.45" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="dotMask"><rect width="1200" height="380" fill="url(#fadeX)"/></mask>
+
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="60"/>
+    </filter>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+
+    .pulse { animation: pulse 2.4s ease-in-out infinite; transform-origin: 84px 73px; }
+    .glowA { animation: drift 14s ease-in-out infinite alternate; }
+    .glowB { animation: drift 18s ease-in-out infinite alternate-reverse; }
+
+    /* Requests travel down through the layers, and each service lights up in turn. */
+    .flow   { animation: flow 2.6s linear infinite; }
+    .flow.s { animation-name: flowShort; }
+    .d1 { animation-delay: .65s; }
+    .d2 { animation-delay: 1.3s; }
+    .d3 { animation-delay: 1.95s; }
+    .tile    { animation: lit 6s ease-in-out infinite; }
+    .tile.t2 { animation-delay: 2s; }
+    .tile.t3 { animation-delay: 4s; }
+
+    @keyframes pulse  { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: .45; transform: scale(.7); } }
+    @keyframes drift  { from { transform: translate(0, 0); } to { transform: translate(-40px, 24px); } }
+    @keyframes flow      { 0% { transform: translateY(0); opacity: 0; } 15%, 80% { opacity: 1; } 100% { transform: translateY(38px); opacity: 0; } }
+    @keyframes flowShort { 0% { transform: translateY(0); opacity: 0; } 15%, 80% { opacity: 1; } 100% { transform: translateY(20px); opacity: 0; } }
+    @keyframes lit       { 0%, 20%, 100% { stroke: #30363d; } 7%, 13% { stroke: #54c5f8; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="380" fill="#0d1117"/>
+
+    <!-- atmosphere -->
+    <circle class="glowA" cx="860" cy="70" r="150" fill="#54c5f8" opacity="0.18" filter="url(#blur)"/>
+    <circle class="glowB" cx="1100" cy="330" r="140" fill="#f5a524" opacity="0.15" filter="url(#blur)"/>
+    <rect width="1200" height="380" fill="url(#dots)" mask="url(#dotMask)"/>
+
+    <!-- role pill -->
+    <rect x="64" y="56" width="296" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
+    <circle class="pulse" cx="84" cy="73" r="4" fill="#3fb950"/>
+    <text class="mono" x="100" y="78" font-size="13.5" fill="#c9d1d9" letter-spacing="1.2">HANDS-ON SOFTWARE ARCHITECT</text>
+
+    <!-- name -->
+    <text class="sans" x="60" y="178" font-size="78" font-weight="800" fill="#f0f6fc" letter-spacing="-2">Bola Samy</text>
+
+    <!-- slogan -->
+    <text class="sans">
+      <tspan x="63" y="229" font-size="28" font-weight="700" fill="#f0f6fc" letter-spacing="-.3">Design it. Build it. Ship it. Run it.</tspan>
+      <tspan x="64" y="259" font-size="19" fill="#8b949e">Software architect and senior engineer at Liquid C2 MENA.</tspan>
+    </text>
+
+    <!-- the disciplines -->
+    <g class="mono" font-size="14">
+      <rect x="64"  y="294" width="204" height="32" rx="8" fill="#161b22" stroke="#30363d"/><text x="78"  y="315" fill="#f0f6fc">Software Architecture</text>
+      <rect x="278" y="294" width="196" height="32" rx="8" fill="#161b22" stroke="#30363d"/><text x="292" y="315" fill="#54c5f8">Software Engineering</text>
+      <rect x="484" y="294" width="78"  height="32" rx="8" fill="#161b22" stroke="#30363d"/><text x="498" y="315" fill="#f5a524">DevOps</text>
+      <rect x="572" y="294" width="70"  height="32" rx="8" fill="#161b22" stroke="#30363d"/><text x="586" y="315" fill="#c9d1d9">Cloud</text>
+    </g>
+
+    <!-- system design: clients, edge, services, data -->
+    <g class="mono">
+      <!-- layer names -->
+      <g font-size="11" fill="#6e7681" letter-spacing=".8" text-anchor="end">
+        <text x="742" y="67">clients</text>
+        <text x="742" y="147">edge</text>
+        <text x="742" y="211">services</text>
+        <text x="742" y="275">data</text>
+      </g>
+
+      <!-- system boundary -->
+      <rect x="756" y="104" width="368" height="206" rx="16" fill="#0d1117" fill-opacity=".5" stroke="#30363d" stroke-width="1.5" stroke-dasharray="5 6"/>
+
+      <!-- connectors -->
+      <path d="M860 80 V124 M1020 80 V124 M826 162 V188 M940 162 V188 M1054 162 V188 M826 226 V252 M920 226 V252 M960 226 V252 M1054 226 V252" stroke="#30363d" stroke-width="1.5" fill="none"/>
+      <circle class="flow"      cx="860"  cy="83"  r="3" fill="#54c5f8"/>
+      <circle class="flow d2"   cx="1020" cy="83"  r="3" fill="#54c5f8"/>
+      <circle class="flow s d1" cx="826"  cy="165" r="3" fill="#54c5f8"/>
+      <circle class="flow s d3" cx="940"  cy="165" r="3" fill="#54c5f8"/>
+      <circle class="flow s d2" cx="1054" cy="165" r="3" fill="#54c5f8"/>
+      <circle class="flow s d2" cx="826"  cy="229" r="3" fill="#54c5f8"/>
+      <circle class="flow s"    cx="920"  cy="229" r="3" fill="#54c5f8"/>
+      <circle class="flow s d1" cx="960"  cy="229" r="3" fill="#f5a524"/>
+      <circle class="flow s d3" cx="1054" cy="229" r="3" fill="#f5a524"/>
+
+      <g font-size="12.5" fill="#c9d1d9" text-anchor="middle">
+        <!-- clients -->
+        <rect x="800" y="46" width="120" height="34" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.5"/><text x="860" y="68">web</text>
+        <rect x="960" y="46" width="120" height="34" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.5"/><text x="1020" y="68">mobile</text>
+
+        <!-- edge -->
+        <rect x="776" y="124" width="328" height="38" rx="9" fill="#161b22" stroke="#54c5f8" stroke-opacity=".7" stroke-width="1.5"/><text x="940" y="148" fill="#f0f6fc">API gateway</text>
+
+        <!-- services -->
+        <rect class="tile"    x="776"  y="188" width="100" height="38" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.5"/><text x="826" y="212">identity</text>
+        <rect class="tile t2" x="890"  y="188" width="100" height="38" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.5"/><text x="940" y="212">core</text>
+        <rect class="tile t3" x="1004" y="188" width="100" height="38" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.5"/><text x="1054" y="212">workers</text>
+
+        <!-- data -->
+        <rect x="776" y="252" width="157" height="38" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.5"/><text x="854.5" y="276">database</text>
+        <rect x="947" y="252" width="157" height="38" rx="9" fill="#161b22" stroke="#f5a524" stroke-opacity=".6" stroke-width="1.5"/><text x="1025.5" y="276">message queue</text>
+      </g>
+    </g>
+
+  </g>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="378.5" rx="19.25" fill="none" stroke="#30363d" stroke-width="1.5"/>
+</svg>
