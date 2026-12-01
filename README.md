@@ -1,31 +1,20 @@
-<img src="assets/header.svg" width="100%" alt="Bola Samy, Senior Software Engineer at Liquid C2 MENA. I design systems and build every layer of them: architecture, backend, cloud, web and mobile.">
+<img src="assets/cover.svg" width="100%" alt="Bola Samy, Senior Software Engineer at Liquid C2 MENA. Software engineering, architecture and DevSecOps. I design systems, build them, and ship them securely.">
 
-I'm a senior software engineer in Cairo with 7+ years of building web, mobile and backend products across fintech, healthtech, edtech and B2B platforms. At Liquid C2 MENA I'm the founding engineer on a security-first B2B platform, and I work on it end to end: architecture, cloud infrastructure, backend, frontend, DevSecOps and quality automation.
+Senior software engineer in Cairo, 7+ years in. I care about how software is designed, built and shipped: clean engineering, sound architecture, and security in the pipeline from the first commit. Right now I'm the founding engineer at Liquid C2 MENA.
 
 [LinkedIn](https://www.linkedin.com/in/bola-samy/) · Cairo, Egypt (UTC+2)
 
-<img src="assets/highlights.svg" width="100%" alt="7+ years building production software. 4 sectors: fintech, healthtech, edtech and B2B. 7 apps shipped to the App Store and Google Play. 10K+ downloads on Safe Investments.">
+<img src="assets/numbers.svg" width="100%" alt="7+ years building production software. 4 sectors: fintech, healthtech, edtech and B2B. 7 apps shipped to the App Store and Google Play. 10K+ downloads on Safe Investments.">
+
+<img src="assets/focus.svg" width="100%" alt="What I focus on. Software engineering: backend, web and mobile, tested at every level. Software architecture: system design and trade-offs, secure and multi-tenant by design, decisions written down. DevSecOps: CI/CD with security gates, infrastructure as code, cloud-native on Azure.">
 
 ## Highlights
 
-- **Founding engineer at Liquid C2 MENA.** I lead the design and delivery of a security-first B2B platform end to end, from the architecture decisions to the pipelines that ship it.
-- **Security built into the pipeline.** CI/CD with static analysis and dependency, container, secret and infrastructure scanning, plus automated tests for access control and tenant isolation.
-- **Fintech in production.** Built the Flutter and iOS apps behind Safe Investments (10K+ downloads) and Touba for Madinet Masr: authentication, transactions and live-issue handling.
-- **Led the architecture overhaul of Bey2ollak**, one of Egypt's best-known traffic apps: analysed the legacy system, redesigned it for scale, and documented the result.
-- **Brought new technology into teams.** Introduced Kotlin Multiplatform at webkeyz through R&D, and AI-assisted development and code review at Liquid C2.
-- **Built Beats AI**, an internal tool that connects Jira and Google Workspace to automate task tracking, write daily reports and surface engineering insights.
-
-## What I do
-
-| Area | In practice |
-| --- | --- |
-| **Architecture and technical leadership** | I choose between monolithic, modular, microservice, event-driven and serverless designs by weighing scalability, security, cost and the team that has to run the result. Technology choices are written down as architecture decision records. |
-| **Secure application engineering** | Backends and web apps with role-based access control, multi-tenant data isolation, separation of duties and audit logging. Input validation, injection prevention, session hardening and XSS protection are defaults, not extras. |
-| **Cloud and infrastructure** | Cloud-native designs on Azure built on least privilege, network isolation, managed identities and secrets, and encryption in transit and at rest. Every environment is provisioned as code with Terraform. |
-| **DevSecOps and automation** | CI/CD pipelines with security gates: static analysis plus dependency, container, secret and infrastructure scanning. Tests at every level (unit, integration, API, end-to-end UI), including security tests for access control and tenant isolation. |
-| **Backend and data** | TypeScript, Node.js and NestJS behind REST and GraphQL APIs. PostgreSQL with row-level security, partitioning, and constraints backed by SQL tests that prove an illegal write fails. |
-| **Web and mobile** | React and Next.js on the web. Flutter, React Native, native iOS in Swift and SwiftUI, and Kotlin Multiplatform on mobile. |
-| **AI in the workflow** | AI-assisted development and code review, MCP integrations, and internal automation tools. |
+- **Founding engineer at Liquid C2 MENA**, leading a security-first B2B platform from the first design decision to production.
+- **Security in the pipeline, not after it.** Scanning and access-control tests run on every change.
+- **Fintech in production.** Safe Investments (10K+ downloads) and Touba for Madinet Masr.
+- **Led the architecture overhaul of Bey2ollak**, one of Egypt's best-known traffic apps.
+- **Brings new tech into teams.** Kotlin Multiplatform at webkeyz, AI-assisted development at Liquid C2, and Beats AI, an internal automation tool.
 
 ## Languages and tools
 
@@ -80,6 +69,19 @@ I'm a senior software engineer in Cairo with 7+ years of building web, mobile an
 
 ## Experience
 
+| Years | Role | Company |
+| --- | --- | --- |
+| 2026 to now | Senior Software Engineer, founding engineer | Liquid C2 MENA |
+| 2023 to 2026 | Senior Software Engineer | webkeyz |
+| 2022 to 2023 | Senior Software Engineer | SoficoPharm |
+| 2022 to 2023 | Senior Mobile Engineer, part-time | Bey2ollak |
+| 2020 to 2022 | Senior Flutter Developer | APPTCOM |
+| 2019 to 2020 | Software Engineer | Arabtesting |
+
+<details>
+<summary><b>What I did in each role</b></summary>
+<br>
+
 **Senior Software Engineer · Liquid C2 MENA** · Jul 2026 to now
 
 - Founding engineer on a security-first B2B platform, responsible for architecture, cloud infrastructure, backend, frontend, DevSecOps and quality automation.
@@ -94,10 +96,6 @@ I'm a senior software engineer in Cairo with 7+ years of building web, mobile an
 - Structured the mobile codebase on clean architecture with reusable modules and a clear split between UI, domain and data.
 - Introduced Kotlin Multiplatform to the team through R&D on sharing business logic across Android and iOS.
 - Built Beats AI, an internal automation tool connecting Jira and Google Workspace, and contributed MCP integrations between mobile and backend systems.
-
-<details>
-<summary><b>Earlier roles</b></summary>
-<br>
 
 **Senior Software Engineer · SoficoPharm** · Oct 2022 to Sep 2023
 
@@ -120,7 +118,9 @@ I'm a senior software engineer in Cairo with 7+ years of building web, mobile an
 
 </details>
 
-## Certifications and education
+<details>
+<summary><b>Certifications and education</b></summary>
+<br>
 
 - Software Architecture: Patterns for Developers · LinkedIn Learning, 2025
 - Enterprise Architecture in Practice · LinkedIn Learning, 2025
@@ -129,6 +129,8 @@ I'm a senior software engineer in Cairo with 7+ years of building web, mobile an
 - Node.js: Securing RESTful APIs · LinkedIn Learning, 2024
 - Advanced iOS Development: Keychain Access · LinkedIn Learning, 2024
 - BSc in Computer Science · Higher Technological Institute, Egypt, 2018
+
+</details>
 
 ## Writing
 

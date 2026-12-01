@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-labelledby="t d">
+  <title id="t">Bola Samy, Senior Software Engineer at Liquid C2 MENA</title>
+  <desc id="d">Software engineering, architecture and DevSecOps. I design systems, build them, and ship them securely.</desc>
+
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="380" rx="20"/></clipPath>
+
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#30363d"/>
+    </pattern>
+    <linearGradient id="fadeX" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0.45" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="dotMask"><rect width="1200" height="380" fill="url(#fadeX)"/></mask>
+
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="60"/>
+    </filter>
+    <filter id="glow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+
+    <!-- dev side is cyan, ops side is amber -->
+    <linearGradient id="loopColor" gradientUnits="userSpaceOnUse" x1="770" y1="0" x2="1110" y2="0">
+      <stop offset="0" stop-color="#54c5f8"/>
+      <stop offset="0.42" stop-color="#54c5f8"/>
+      <stop offset="0.58" stop-color="#f5a524"/>
+      <stop offset="1" stop-color="#f5a524"/>
+    </linearGradient>
+
+    <!-- one continuous loop: release, deploy, monitor, then code, build, test -->
+    <path id="loop" pathLength="1000" d="M940 190 C990 100 1110 100 1110 190 C1110 280 990 280 940 190 C890 100 770 100 770 190 C770 280 890 280 940 190 Z"/>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+
+    .pulse { animation: pulse 2.4s ease-in-out infinite; transform-origin: 84px 73px; }
+    .glowA { animation: drift 14s ease-in-out infinite alternate; }
+    .glowB { animation: drift 18s ease-in-out infinite alternate-reverse; }
+
+    /* Two bright runs chase each other round the loop, half a lap apart. */
+    .run   { stroke-dasharray: 140 860; animation: run 8s linear infinite; }
+    .run.b { stroke-dashoffset: 500; animation-name: runB; }
+
+    /* Each stage lights up as a run passes through it. */
+    .node  { transform-box: fill-box; transform-origin: center; animation: hit 4s ease-out infinite; }
+    .n1 { animation-delay: .44s; }
+    .n2 { animation-delay: 1.44s; }
+    .n3 { animation-delay: 2.44s; }
+    .sec { animation: secure 4s ease-in-out infinite; }
+
+    @keyframes pulse  { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: .45; transform: scale(.7); } }
+    @keyframes drift  { from { transform: translate(0, 0); } to { transform: translate(-40px, 24px); } }
+    @keyframes run    { from { stroke-dashoffset: 1000; } to { stroke-dashoffset: 0; } }
+    @keyframes runB   { from { stroke-dashoffset: 1500; } to { stroke-dashoffset: 500; } }
+    @keyframes hit    { 0%, 22%, 100% { transform: scale(1); fill: #0d1117; } 7% { transform: scale(1.55); fill: #f0f6fc; } }
+    @keyframes secure { 0%, 100% { stroke-opacity: .55; } 50% { stroke-opacity: 1; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="380" fill="#0d1117"/>
+
+    <!-- atmosphere -->
+    <circle class="glowA" cx="860" cy="70" r="150" fill="#54c5f8" opacity="0.18" filter="url(#blur)"/>
+    <circle class="glowB" cx="1100" cy="330" r="140" fill="#f5a524" opacity="0.15" filter="url(#blur)"/>
+    <rect width="1200" height="380" fill="url(#dots)" mask="url(#dotMask)"/>
+
+    <!-- role pill -->
+    <rect x="64" y="56" width="426" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
+    <circle class="pulse" cx="84" cy="73" r="4" fill="#3fb950"/>
+    <text class="mono" x="100" y="78" font-size="13.5" fill="#c9d1d9" letter-spacing="1.2">SENIOR SOFTWARE ENGINEER · LIQUID C2 MENA</text>
+
+    <!-- name -->
+    <text class="sans" x="60" y="178" font-size="78" font-weight="800" fill="#f0f6fc" letter-spacing="-2">Bola Samy</text>
+
+    <!-- what I care about -->
+    <text class="sans" font-size="22" fill="#c9d1d9">
+      <tspan x="64" y="226">Software engineering, architecture and DevSecOps.</tspan>
+      <tspan x="64" y="256" fill="#8b949e">I design systems, build them, and ship them securely.</tspan>
+    </text>
+
+    <!-- the three disciplines -->
+    <g class="mono" font-size="14">
+      <rect x="64"  y="294" width="196" height="32" rx="8" fill="#161b22" stroke="#30363d"/><text x="78"  y="315" fill="#54c5f8">Software Engineering</text>
+      <rect x="270" y="294" width="204" height="32" rx="8" fill="#161b22" stroke="#30363d"/><text x="284" y="315" fill="#f0f6fc">Software Architecture</text>
+      <rect x="484" y="294" width="104" height="32" rx="8" fill="#161b22" stroke="#30363d"/><text x="498" y="315" fill="#f5a524">DevSecOps</text>
+    </g>
+
+    <!-- DevSecOps loop -->
+    <use href="#loop" fill="none" stroke="#21262d" stroke-width="18" stroke-linecap="round"/>
+    <use href="#loop" fill="none" stroke="url(#loopColor)" stroke-width="3" stroke-opacity=".45"/>
+    <use class="run"   href="#loop" fill="none" stroke="url(#loopColor)" stroke-width="12" stroke-linecap="round" filter="url(#glow)" opacity=".8"/>
+    <use class="run b" href="#loop" fill="none" stroke="url(#loopColor)" stroke-width="12" stroke-linecap="round" filter="url(#glow)" opacity=".8"/>
+    <use class="run"   href="#loop" fill="none" stroke="url(#loopColor)" stroke-width="5" stroke-linecap="round"/>
+    <use class="run b" href="#loop" fill="none" stroke="url(#loopColor)" stroke-width="5" stroke-linecap="round"/>
+
+    <g class="mono" font-size="22" font-weight="700" letter-spacing="4" text-anchor="middle">
+      <text x="857" y="198" fill="#54c5f8" fill-opacity=".75">DEV</text>
+      <text x="1027" y="198" fill="#f5a524" fill-opacity=".75">OPS</text>
+    </g>
+
+    <!-- stages -->
+    <g stroke-width="2.5">
+      <circle class="node n1" cx="1044" cy="122.5" r="6" fill="#0d1117" stroke="#f5a524"/>
+      <circle class="node n2" cx="1110" cy="190"   r="6" fill="#0d1117" stroke="#f5a524"/>
+      <circle class="node n3" cx="1044" cy="257.5" r="6" fill="#0d1117" stroke="#f5a524"/>
+      <circle class="node n1" cx="836"  cy="122.5" r="6" fill="#0d1117" stroke="#54c5f8"/>
+      <circle class="node n2" cx="770"  cy="190"   r="6" fill="#0d1117" stroke="#54c5f8"/>
+      <circle class="node n3" cx="836"  cy="257.5" r="6" fill="#0d1117" stroke="#54c5f8"/>
+    </g>
+    <g class="mono" font-size="13.5" fill="#c9d1d9">
+      <text x="836"  y="102" text-anchor="middle">code</text>
+      <text x="756"  y="194.5" text-anchor="end">build</text>
+      <text x="836"  y="288" text-anchor="middle">test</text>
+      <text x="1044" y="102" text-anchor="middle">release</text>
+      <text x="1124" y="194.5">deploy</text>
+      <text x="1044" y="288" text-anchor="middle">monitor</text>
+    </g>
+
+    <!-- security sits where the two halves meet -->
+    <rect class="sec" x="908" y="173" width="64" height="34" rx="17" fill="#0d1117" stroke="#3fb950" stroke-width="2"/>
+    <text class="mono" x="940" y="195" font-size="13" font-weight="700" letter-spacing="2" fill="#3fb950" text-anchor="middle">SEC</text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="378.5" rx="19.25" fill="none" stroke="#30363d" stroke-width="1.5"/>
+</svg>
