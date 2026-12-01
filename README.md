@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Bola Samy, Senior Software Engineer at LiquidC2. I design systems and build every layer of them: architecture, backend, cloud, web and mobile.">
+<img src="assets/banner.svg" width="100%" alt="Bola Samy, Senior Software Engineer at LiquidC2. I design systems and build every layer of them: architecture, backend, cloud, web and mobile.">
 
 I'm a senior software engineer in Cairo, working at LiquidC2. I design systems and then build them across the stack: the architecture and data model, the backend, the cloud infrastructure it runs on, and the web and mobile clients on top. I started in mobile in 2019 and I still ship it.
 
