@@ -1,0 +1,3 @@
+# Generated cards are published to the output branch by the workflow.
+dist/
+.DS_Store
