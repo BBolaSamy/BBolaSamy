@@ -4,6 +4,17 @@ I'm a senior software engineer in Cairo with 7+ years of building web, mobile an
 
 [LinkedIn](https://www.linkedin.com/in/bola-samy/) · Cairo, Egypt (UTC+2)
 
+<img src="assets/highlights.svg" width="100%" alt="7+ years building production software. 4 sectors: fintech, healthtech, edtech and B2B. 7 apps shipped to the App Store and Google Play. 10K+ downloads on Safe Investments.">
+
+## Highlights
+
+- **Founding engineer at Liquid C2 MENA.** I lead the design and delivery of a security-first B2B platform end to end, from the architecture decisions to the pipelines that ship it.
+- **Security built into the pipeline.** CI/CD with static analysis and dependency, container, secret and infrastructure scanning, plus automated tests for access control and tenant isolation.
+- **Fintech in production.** Built the Flutter and iOS apps behind Safe Investments (10K+ downloads) and Touba for Madinet Masr: authentication, transactions and live-issue handling.
+- **Led the architecture overhaul of Bey2ollak**, one of Egypt's best-known traffic apps: analysed the legacy system, redesigned it for scale, and documented the result.
+- **Brought new technology into teams.** Introduced Kotlin Multiplatform at webkeyz through R&D, and AI-assisted development and code review at Liquid C2.
+- **Built Beats AI**, an internal tool that connects Jira and Google Workspace to automate task tracking, write daily reports and surface engineering insights.
+
 ## What I do
 
 | Area | In practice |
@@ -69,14 +80,55 @@ I'm a senior software engineer in Cairo with 7+ years of building web, mobile an
 
 ## Experience
 
-| Years | Role | Company |
-| --- | --- | --- |
-| 2026 to now | Senior Software Engineer | Liquid C2 MENA |
-| 2023 to 2026 | Senior Software Engineer | webkeyz |
-| 2022 to 2023 | Senior Software Engineer | SoficoPharm |
-| 2022 to 2023 | Senior Mobile Engineer, part-time | Bey2ollak |
-| 2020 to 2022 | Senior Flutter Developer | APPTCOM |
-| 2019 to 2020 | Software Engineer | Arabtesting |
+**Senior Software Engineer · Liquid C2 MENA** · Jul 2026 to now
+
+- Founding engineer on a security-first B2B platform, responsible for architecture, cloud infrastructure, backend, frontend, DevSecOps and quality automation.
+- Weighed monolithic, modular, microservice, event-driven and serverless designs, chose the stack, and recorded each choice as an architecture decision record.
+- Built role-based access control, multi-tenant data isolation, separation of duties and audit logging into the backend and web apps.
+- Designed the cloud setup around least privilege, network isolation, managed identities and secrets, and encryption, with every environment provisioned as code.
+- Set up CI/CD with security gates and automated tests at every level, and introduced AI-assisted development and code review.
+
+**Senior Software Engineer · webkeyz** · Sep 2023 to Jun 2026
+
+- Built Flutter and iOS features for the fintech products Safe and Touba, covering authentication, transactions, API-driven flows and production issues.
+- Structured the mobile codebase on clean architecture with reusable modules and a clear split between UI, domain and data.
+- Introduced Kotlin Multiplatform to the team through R&D on sharing business logic across Android and iOS.
+- Built Beats AI, an internal automation tool connecting Jira and Google Workspace, and contributed MCP integrations between mobile and backend systems.
+
+<details>
+<summary><b>Earlier roles</b></summary>
+<br>
+
+**Senior Software Engineer · SoficoPharm** · Oct 2022 to Sep 2023
+
+- Built medtech mobile and backend features in Flutter, native iOS, NestJS and React for patients, doctors and marketplace users.
+- Kept business rules testable and independent of the UI with clean architecture and state management patterns.
+
+**Senior Mobile Engineer · Bey2ollak** · part-time · Sep 2022 to Sep 2023
+
+- Led the revamp of the app's architecture for long-term scalability and maintainability.
+- Analysed the legacy architecture to find performance bottlenecks, then documented the new system for future maintenance and onboarding.
+
+**Senior Flutter Developer · APPTCOM** · Jul 2020 to Oct 2022
+
+- Engineered the KIDSTAR apps for children and parents, including a secure digital library with parent-controlled purchases.
+- Built real-time tracking of each child's reading progress.
+
+**Software Engineer · Arabtesting** · Jan 2019 to Jul 2020
+
+- Built psychological assessment apps and learning games for children with special needs.
+
+</details>
+
+## Certifications and education
+
+- Software Architecture: Patterns for Developers · LinkedIn Learning, 2025
+- Enterprise Architecture in Practice · LinkedIn Learning, 2025
+- Platform Engineering Foundations · LinkedIn Learning, 2025
+- DevOps Foundations: Monitoring and Observability · LinkedIn Learning, 2026
+- Node.js: Securing RESTful APIs · LinkedIn Learning, 2024
+- Advanced iOS Development: Keychain Access · LinkedIn Learning, 2024
+- BSc in Computer Science · Higher Technological Institute, Egypt, 2018
 
 ## Writing
 
@@ -109,12 +161,6 @@ Most of what I build lives in private repositories. Two things that don't:
 | DDI by ArabTesting | Assessment | Developmental delay assessment across five skill areas |
 
 </details>
-
-## How I work
-
-- **Design before code.** The architecture and the data model are written down and reviewed first.
-- **Security is part of the build.** Access control and tenant isolation get their own tests, and scanners run in the pipeline.
-- **Agents implement, I review.** I write the brief, an agent writes the diff, a second pass reviews it, and I decide what merges.
 
 ## Activity
 
