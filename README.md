@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Bola Samy, hands-on software architect. Design it. Build it. Ship it. Run it. Software architect and senior engineer at Liquid C2 MENA.">
+<img src="assets/blueprint.svg" width="100%" alt="Bola Samy, hands-on software architect. Design it. Build it. Ship it. Run it. A full system architecture: web and mobile clients, an API gateway, services, data stores and observability running in a cloud defined as code, delivered by a CI/CD pipeline.">
 
 ### Software Architect · Senior Software Engineer · DevOps and Cloud
 
