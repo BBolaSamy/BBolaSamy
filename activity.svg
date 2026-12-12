@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t d">
+  <title id="t">1,913 contributions in the last 12 months</title>
+  <desc id="d">148 active days, longest streak 9 days, busiest week 543 contributions.</desc>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+    .bar { transform-box: fill-box; transform-origin: bottom; animation: grow .7s cubic-bezier(.2, .7, .2, 1) both; }
+    @keyframes grow { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+    @media (prefers-reduced-motion: reduce) { .bar { animation: none; } }
+  </style>
+  <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="15.25" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <g>
+    <text class="mono" x="48" y="60" font-size="13" letter-spacing="1.4" fill="#8b949e">LAST 12 MONTHS</text>
+    <text class="sans" x="45" y="128" font-size="64" font-weight="800" letter-spacing="-2" fill="#f0f6fc">1,913</text>
+    <text class="sans" x="48" y="158" font-size="18" fill="#c9d1d9">contributions</text>
+    <path d="M48 186 H388" stroke="#30363d"/>
+    <text class="sans" x="48" y="226" font-size="28" font-weight="700" fill="#f0f6fc">148</text>
+    <text class="sans" x="48" y="250" font-size="13.5" fill="#8b949e">active days</text>
+    <text class="sans" x="176" y="226" font-size="28" font-weight="700" fill="#f0f6fc">9d</text>
+    <text class="sans" x="176" y="250" font-size="13.5" fill="#8b949e">longest streak</text>
+    <text class="sans" x="304" y="226" font-size="28" font-weight="700" fill="#f5a524">543</text>
+    <text class="sans" x="304" y="250" font-size="13.5" fill="#8b949e">busiest week</text>
+  </g>
+  <g>
+    <text class="mono" x="452" y="60" font-size="13" letter-spacing="1.4" fill="#8b949e">PER WEEK</text>
+    <path d="M452 238.5 H1152" stroke="#30363d"/>
+    <rect class="bar" style="animation-delay:0ms" x="454" y="230" width="9.2" height="2" rx="3" fill="#30363d" opacity="1"><title>Week of 2025-12-07: 0</title></rect>
+    <rect class="bar" style="animation-delay:14ms" x="467.2" y="228" width="9.2" height="4" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2025-12-14: 7</title></rect>
+    <rect class="bar" style="animation-delay:28ms" x="480.4" y="228" width="9.2" height="4" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2025-12-21: 12</title></rect>
+    <rect class="bar" style="animation-delay:42ms" x="493.6" y="228" width="9.2" height="4" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2025-12-28: 3</title></rect>
+    <rect class="bar" style="animation-delay:56ms" x="506.8" y="230" width="9.2" height="2" rx="3" fill="#30363d" opacity="1"><title>Week of 2026-01-04: 0</title></rect>
+    <rect class="bar" style="animation-delay:70ms" x="520" y="228" width="9.2" height="4" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-01-11: 10</title></rect>
+    <rect class="bar" style="animation-delay:84ms" x="533.2" y="230" width="9.2" height="2" rx="3" fill="#30363d" opacity="1"><title>Week of 2026-01-18: 0</title></rect>
+    <rect class="bar" style="animation-delay:98ms" x="546.5" y="228" width="9.2" height="4" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-01-25: 13</title></rect>
+    <rect class="bar" style="animation-delay:112ms" x="559.7" y="228" width="9.2" height="4" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-02-01: 2</title></rect>
+    <rect class="bar" style="animation-delay:126ms" x="572.9" y="227.4" width="9.2" height="4.6" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-02-08: 17</title></rect>
+    <rect class="bar" style="animation-delay:140ms" x="586.1" y="227.6" width="9.2" height="4.4" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-02-15: 16</title></rect>
+    <rect class="bar" style="animation-delay:154ms" x="599.3" y="227.4" width="9.2" height="4.6" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-02-22: 17</title></rect>
+    <rect class="bar" style="animation-delay:168ms" x="612.5" y="227.1" width="9.2" height="4.9" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-03-01: 18</title></rect>
+    <rect class="bar" style="animation-delay:182ms" x="625.7" y="228" width="9.2" height="4" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-03-08: 13</title></rect>
+    <rect class="bar" style="animation-delay:196ms" x="638.9" y="228" width="9.2" height="4" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-03-15: 9</title></rect>
+    <rect class="bar" style="animation-delay:210ms" x="652.1" y="228" width="9.2" height="4" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-03-22: 11</title></rect>
+    <rect class="bar" style="animation-delay:224ms" x="665.3" y="228" width="9.2" height="4" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-03-29: 7</title></rect>
+    <rect class="bar" style="animation-delay:238ms" x="678.5" y="227.6" width="9.2" height="4.4" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-04-05: 16</title></rect>
+    <rect class="bar" style="animation-delay:252ms" x="691.7" y="227.6" width="9.2" height="4.4" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-04-12: 16</title></rect>
+    <rect class="bar" style="animation-delay:266ms" x="704.9" y="218.6" width="9.2" height="13.4" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-04-19: 49</title></rect>
+    <rect class="bar" style="animation-delay:280ms" x="718.2" y="228" width="9.2" height="4" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-04-26: 12</title></rect>
+    <rect class="bar" style="animation-delay:294ms" x="731.4" y="227.4" width="9.2" height="4.6" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-05-03: 17</title></rect>
+    <rect class="bar" style="animation-delay:308ms" x="744.6" y="227.6" width="9.2" height="4.4" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-05-10: 16</title></rect>
+    <rect class="bar" style="animation-delay:322ms" x="757.8" y="228" width="9.2" height="4" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-05-17: 11</title></rect>
+    <rect class="bar" style="animation-delay:336ms" x="771" y="228" width="9.2" height="4" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-05-24: 11</title></rect>
+    <rect class="bar" style="animation-delay:350ms" x="784.2" y="228" width="9.2" height="4" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-05-31: 14</title></rect>
+    <rect class="bar" style="animation-delay:364ms" x="797.4" y="228" width="9.2" height="4" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-06-07: 4</title></rect>
+    <rect class="bar" style="animation-delay:378ms" x="810.6" y="227.1" width="9.2" height="4.9" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-06-14: 18</title></rect>
+    <rect class="bar" style="animation-delay:392ms" x="823.8" y="225.2" width="9.2" height="6.8" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-06-21: 25</title></rect>
+    <rect class="bar" style="animation-delay:406ms" x="837" y="228" width="9.2" height="4" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-06-28: 3</title></rect>
+    <rect class="bar" style="animation-delay:420ms" x="850.2" y="228" width="9.2" height="4" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-07-05: 13</title></rect>
+    <rect class="bar" style="animation-delay:434ms" x="863.4" y="228" width="9.2" height="4" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-07-12: 4</title></rect>
+    <rect class="bar" style="animation-delay:448ms" x="876.6" y="228" width="9.2" height="4" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-07-19: 4</title></rect>
+    <rect class="bar" style="animation-delay:462ms" x="889.8" y="230" width="9.2" height="2" rx="3" fill="#30363d" opacity="1"><title>Week of 2026-07-26: 0</title></rect>
+    <rect class="bar" style="animation-delay:476ms" x="903.1" y="230" width="9.2" height="2" rx="3" fill="#30363d" opacity="1"><title>Week of 2026-08-02: 0</title></rect>
+    <rect class="bar" style="animation-delay:490ms" x="916.3" y="230" width="9.2" height="2" rx="3" fill="#30363d" opacity="1"><title>Week of 2026-08-09: 0</title></rect>
+    <rect class="bar" style="animation-delay:504ms" x="929.5" y="226.3" width="9.2" height="5.7" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-08-16: 21</title></rect>
+    <rect class="bar" style="animation-delay:518ms" x="942.7" y="230" width="9.2" height="2" rx="3" fill="#30363d" opacity="1"><title>Week of 2026-08-23: 0</title></rect>
+    <rect class="bar" style="animation-delay:532ms" x="955.9" y="202" width="9.2" height="30" rx="3" fill="#54c5f8" opacity="0.6"><title>Week of 2026-08-30: 110</title></rect>
+    <rect class="bar" style="animation-delay:546ms" x="969.1" y="228" width="9.2" height="4" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-09-06: 13</title></rect>
+    <rect class="bar" style="animation-delay:560ms" x="982.3" y="230" width="9.2" height="2" rx="3" fill="#30363d" opacity="1"><title>Week of 2026-09-13: 0</title></rect>
+    <rect class="bar" style="animation-delay:574ms" x="995.5" y="228" width="9.2" height="4" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-09-20: 2</title></rect>
+    <rect class="bar" style="animation-delay:588ms" x="1008.7" y="227.4" width="9.2" height="4.6" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-09-27: 17</title></rect>
+    <rect class="bar" style="animation-delay:602ms" x="1021.9" y="212.1" width="9.2" height="19.9" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-10-04: 73</title></rect>
+    <rect class="bar" style="animation-delay:616ms" x="1035.1" y="228" width="9.2" height="4" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-10-11: 2</title></rect>
+    <rect class="bar" style="animation-delay:630ms" x="1048.3" y="230" width="9.2" height="2" rx="3" fill="#30363d" opacity="1"><title>Week of 2026-10-18: 0</title></rect>
+    <rect class="bar" style="animation-delay:644ms" x="1061.5" y="220" width="9.2" height="12" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-10-25: 44</title></rect>
+    <rect class="bar" style="animation-delay:658ms" x="1074.8" y="212.1" width="9.2" height="19.9" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-11-01: 73</title></rect>
+    <rect class="bar" style="animation-delay:672ms" x="1088" y="194.7" width="9.2" height="37.3" rx="3" fill="#54c5f8" opacity="0.6"><title>Week of 2026-11-08: 137</title></rect>
+    <rect class="bar" style="animation-delay:686ms" x="1101.2" y="84" width="9.2" height="148" rx="3" fill="#f5a524" opacity="1"><title>Week of 2026-11-15: 543</title></rect>
+    <rect class="bar" style="animation-delay:700ms" x="1114.4" y="200.1" width="9.2" height="31.9" rx="3" fill="#54c5f8" opacity="0.6"><title>Week of 2026-11-22: 117</title></rect>
+    <rect class="bar" style="animation-delay:714ms" x="1127.6" y="144" width="9.2" height="88" rx="3" fill="#54c5f8" opacity="0.8"><title>Week of 2026-11-29: 323</title></rect>
+    <rect class="bar" style="animation-delay:728ms" x="1140.8" y="218.4" width="9.2" height="13.6" rx="3" fill="#54c5f8" opacity="0.5"><title>Week of 2026-12-06: 50</title></rect>
+    <text class="mono" x="452" y="260" font-size="12" fill="#6e7681">Dec</text>
+    <text class="mono" x="504.8" y="260" font-size="12" fill="#6e7681">Jan</text>
+    <text class="mono" x="557.7" y="260" font-size="12" fill="#6e7681">Feb</text>
+    <text class="mono" x="610.5" y="260" font-size="12" fill="#6e7681">Mar</text>
+    <text class="mono" x="676.5" y="260" font-size="12" fill="#6e7681">Apr</text>
+    <text class="mono" x="729.4" y="260" font-size="12" fill="#6e7681">May</text>
+    <text class="mono" x="795.4" y="260" font-size="12" fill="#6e7681">Jun</text>
+    <text class="mono" x="848.2" y="260" font-size="12" fill="#6e7681">Jul</text>
+    <text class="mono" x="901.1" y="260" font-size="12" fill="#6e7681">Aug</text>
+    <text class="mono" x="967.1" y="260" font-size="12" fill="#6e7681">Sep</text>
+    <text class="mono" x="1019.9" y="260" font-size="12" fill="#6e7681">Oct</text>
+    <text class="mono" x="1072.8" y="260" font-size="12" fill="#6e7681">Nov</text>
+    <text class="mono" x="1138.8" y="260" font-size="12" fill="#6e7681">Dec</text>
+  </g>
+</svg>
